@@ -38,7 +38,7 @@
     "prepack": "node -e \"require('fs').copyFileSync('../../LICENSE','LICENSE')\""
   },
   "dependencies": {
-    "earcut": "^3.0.2"
+    "earcut": "^3.2.5"
   },
   "homepage": "https://github.com/lobojoel2003/Raisedline#readme",
   "bugs": {
